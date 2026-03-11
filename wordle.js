@@ -1,6 +1,4 @@
 document.addEventListener("DOMContentLoaded", async () => {
-  // placeholder for your Gemini API key and URL
-  const GEMINI_API_KEY = 'AIzaSyD6iF62kiEavKzCveBErTQ-3KB3OdUnB5Y';
   //
   // The correct endpoint for the Gemini 2.5 Flash model
   const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
